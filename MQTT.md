@@ -3,4 +3,9 @@ Msgs are not compresssed as normally we're using 4G connection from the SmartPho
 
 For MQTT connectivity I'm using MQTT Paho client for Python. See: https://www.eclipse.org/paho/clients/python/
 
+To install Paho client library:
+
+pip install paho-mqtt
+
+
 The handling of MQTT connectivity and publishing is encapsulated inside the Device class.
