@@ -1,4 +1,4 @@
-Welcome to my OBDII project
+Welcome to my **OBDII project**
 
 This project contains the Python code for my larger Connected Car project.
 
