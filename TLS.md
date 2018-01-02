@@ -1,8 +1,8 @@
 Communication between RPI and MQTT broker in the Cloud is protected using TLS.
 
-Communication 
+Communication: 
 * is encrypted
-* RPI validate MQTT host name
+* RPI validate MQTT Broker host name
 
 For the purpouse of this project I have created, using OPENSSL, a CA (with self-signed certificate)
  
