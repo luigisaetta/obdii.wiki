@@ -7,7 +7,9 @@ To send commands to the CAR simply send a well formatted JSON msg to this topic
 
 This is an example of command:
 
-{"CARID":"BMWX1", "SENDER":"TEST","DTIME":"01-01-2018 18:15:26","COMM_TYPE":"PRINT","PARAMS":[1,"pippo"]}
+`{"CARID":"BMWX1", "SENDER":"TEST",`
+`"DTIME":"01-01-2018 18:15:26","COMM_TYPE":"PRINT",`
+`"PARAMS":[1,"pippo"]}`
 
 Commands Processor is implemented as a System Service.
 Command are logged in OBD2_HOME/commands.log
