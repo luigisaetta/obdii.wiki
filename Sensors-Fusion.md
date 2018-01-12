@@ -1,4 +1,4 @@
-Per ora in italiano (note di lavoro)
+(Per ora in italiano)
 Una delle elaborazioni da compiere sui dati è di combinare dati provenienti da sensori differenti, eventualmente riconciliando alcuni di questi dati, combinarli arrivando ad un accuratezza maggiore.
 Un esempio concreto riguarda i dati GPS.
 Il msg principale, nella versione attuale (0.9) è il msg OBD2, che è inviato con regolarità, con una frequenza di circa 6 sec. I messaggi con i dati GPS sono inviati direttamente dallo SmartPhone e seguono una periodicità differente e sono inviati con minore regolarità.
