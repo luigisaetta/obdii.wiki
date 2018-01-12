@@ -8,10 +8,12 @@ Anche per far funzionare meglio la demo è bene conciliare questi dati in un uni
 La soluzione identificata ora utilizza due flussi NodeRED.
 
 1. I messaggi con le tracks sono elaborati dal flusso1 e sono salvati in REDS utilizzando come chiave il CARID (nella demo googx1).
-In questo modo in REDIS è disponibile sempre l'ultima posizione nota (GPS) dell'auto. Il messaggi contiene anche una marca temporale, ma in prima fase questa marca non è utilizzat (la posizione ota potrebbe essere troppo vecchia per essere utilizzata)
+In questo modo in REDIS è disponibile sempre l'ultima posizione nota (GPS) dell'auto. Il messaggi contiene anche una marca temporale, ma in prima fase questa marca non è utilizzato (la posizione ota potrebbe essere troppo vecchia per essere utilizzata)
 
 2. Quando arriva un messaggio di tipo OBD parte il flusso2, che legge il messaggio di flusso1 da Redis ed aggiunge al messaggio OBD2 lat e lon... 
 
 3. Il messaggio cosi "enriched" è inviato in parallelo alle due UI (OBD2 e WorldMap), in modo da avere posizione sulla mappa sincronizzata con i dati OBD2...inoltre questo messaggio "completo" + salvato in tabella MySQL.
 
-4. 
+Sviluppi futuri:
+
+4. I dati OBD2 contengono la velocità e quindi si puo', in qualche misura, stimare la distanza percorsa. Questo dato potrebbe essere usato per stimare una posizione sulla Mappa laddove un dato GPS aggiornato non è ricevuto (ad esempio perche' sono in una galleria).
