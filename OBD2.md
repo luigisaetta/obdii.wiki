@@ -6,6 +6,20 @@ This "key" are devices with an ELM 327 chip, able to requeste data to ECU and pr
 
 In our case, we use, as a Field Gateway, a RPI 3 that receives all the data using Bluetooth.
 
+This is the list of data we're currently reading from the car OBD2:
+* RPM
+* SPEED
+* THROTTLE_POS
+* AMBIANT_AIR_TEMP
+* MAF
+* COOLANT_TEMP
+* INTAKE_TEMP
+* RUN_TIME
+* DISTANCE
+* WARMUPS
+* ENGINE_LOAD
+
+
 A good **introduction** on what is OBD2 and what kind of data can be extracted from OBD2 interface:
 
 * [OBD2 explained](https://youtu.be/OhShoU_E-0g)
