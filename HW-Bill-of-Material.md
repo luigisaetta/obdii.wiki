@@ -9,3 +9,4 @@ The total price (lower is better) was one of the key design constraints.
 * OBD2 Bluetooth Diagnostic Scanner ([Bluetooth OBD2 scanner)](https://www.amazon.it/Goliton%C2%AE-Bluetooth-Diagnostic-Controllare-dellautomobile/dp/B009NPAORC/ref=sr_1_4?ie=UTF8&qid=1514907927&sr=8-4&keywords=obd2+bluetooth)
 * A PowerBank to power RPI 3 (check if the USB plug on the car can be used to power the RPI)
 * (optional) Google Voice Kit
+* Globalsat GStar IV USB GPS 
